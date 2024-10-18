@@ -97,6 +97,4 @@ pip install requests
 python fetch_crypto_data.py
 ```
 
-**Adjust the URL**: You can replace the RAW_JSON_URL variable with any other valid JSON file URL if you wish to use a different data source.
-
 Feel free to contribute to this project by providing feedback, submitting issues, or offering pull requests to improve the code and its functionality
